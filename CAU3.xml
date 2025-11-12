@@ -64,6 +64,10 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
       <a name="width" val="4"/>
       <a name="tristate" val="false"/>
     </comp>
+    <comp lib="3" loc="(240,180)" name="BitAdder">
+      <a name="width" val="4"/>
+      <a name="inputs" val="2"/>
+    </comp>
     <comp lib="0" loc="(340,180)" name="Pin">
       <a name="facing" val="west"/>
       <a name="output" val="true"/>
@@ -71,9 +75,9 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
       <a name="tristate" val="false"/>
       <a name="labelloc" val="east"/>
     </comp>
-    <comp lib="3" loc="(240,180)" name="BitAdder">
-      <a name="width" val="4"/>
-      <a name="inputs" val="2"/>
+    <comp lib="6" loc="(226,124)" name="Text">
+      <a name="text" val="Nguyễn Hữu Bảo Khiêm_6551071047"/>
+      <a name="font" val="SansSerif plain 16"/>
     </comp>
   </circuit>
 </project>
